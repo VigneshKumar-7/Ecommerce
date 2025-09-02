@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  body {
+    font-family: "Poppins", sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  .button-52 {
+    background: #4f46e5;
+    color: #fff;
+    font-size: 15px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+
+  .button-52:hover {
+    background: #4338ca;
+    transform: translateY(-2px);
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+  }
+
+  .container {
+    max-width: 500px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.1);
+  }
+
+  label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #222;
+  }
+
+  input[type="text"],
+  textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 16px;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  input[type="text"]:focus,
+  textarea:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 6px rgba(79, 70, 229, 0.2);
+    outline: none;
+  }
+
+  textarea {
+    min-height: 100px;
+    resize: vertical;
+  }
+
+  .rate {
+    display: flex;
+    justify-content: center;
+    margin: 15px 0;
+    gap: 5px;
+  }
+
+  .rate input {
+    display: none;
+  }
+
+  .rate label {
+    font-size: 28px;
+    color: #ddd;
+    cursor: pointer;
+    transition: color 0.3s;
+  }
+
+  .rate input:checked ~ label,
+  .rate label:hover,
+  .rate label:hover ~ label {
+    color: #facc15; /* gold */
+  }
+
+  center .button-52 {
+    margin-top: 10px;
+    width: 40%;
+  }
+</style>
+
+<body>
+  <a href="#"><button class="button-52">Go to home</button></a>
+
+<div class="container">
+<form method="POST">
+    <label>Review Title</label>
+    <input type="text" name="title"><br>
+    <label>Review Discription</label>
+    <textarea name="review"></textarea><br>
+    <div class="rate">
+        <input type="radio" id="star5" name="rate" value="5" />
+        <label for="star5" title="text">5 stars</label>
+        <input type="radio" id="star4" name="rate" value="4" />
+        <label for="star4" title="text">4 stars</label>
+        <input type="radio" id="star3" name="rate" value="3" />
+        <label for="star3" title="text">3 stars</label>
+        <input type="radio" id="star2" name="rate" value="2" />
+        <label for="star2" title="text">2 stars</label>
+        <input type="radio" id="star1" name="rate" value="1" />
+        <label for="star1" title="text">1 star</label>
+      </div><br>
+    
+
+</div><br>
+<center><button class="button-52">submit</button></center>
+</body>
+</html>
